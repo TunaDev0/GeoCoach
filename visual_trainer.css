@@ -1,0 +1,155 @@
+/* Floating Button */
+.geocoach-trainer-btn {
+    position: fixed;
+    bottom: 120px;
+    left: 20px; /* Spostato a sinistra */
+    z-index: 99999;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.geocoach-trainer-btn:hover {
+    transform: scale(1.1);
+}
+
+.geocoach-trainer-btn svg {
+    width: 30px;
+    height: 30px;
+    fill: white;
+}
+
+/* Results Panel */
+.geocoach-trainer-panel {
+    position: fixed;
+    bottom: 190px;
+    left: 20px; /* Spostato a sinistra per allinearsi col bottone */
+    width: 320px;
+    background: rgba(30, 30, 30, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    z-index: 99999;
+    /* display: none;  <-- Rimosso perché gestito via JS con classe visible */
+    display: none; /* Default hidden */
+    overflow: hidden;
+    max-height: 80vh;
+    flex-direction: column;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.geocoach-trainer-panel:hover {
+    opacity: 1;
+}
+
+.geocoach-trainer-panel.visible {
+    display: flex;
+}
+
+.geocoach-panel-header {
+    padding: 15px;
+    background: rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: move; /* Indica che è spostabile */
+    user-select: none; /* Previene selezione testo durante drag */
+}
+
+.geocoach-panel-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.geocoach-reset-btn {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 0;
+}
+
+.geocoach-reset-btn:hover {
+    color: white;
+}
+
+.geocoach-close-btn {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 0;
+}
+
+.geocoach-close-btn:hover {
+    color: white;
+}
+
+.geocoach-panel-content {
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.geocoach-clue-item {
+    background: rgba(255,255,255,0.05);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 3px solid #764ba2;
+}
+
+.geocoach-clue-category {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #aaa;
+    margin-bottom: 4px;
+}
+
+.geocoach-clue-text {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.geocoach-confidence-high { border-left-color: #4CAF50; }
+.geocoach-confidence-medium { border-left-color: #FFC107; }
+.geocoach-confidence-low { border-left-color: #F44336; }
+
+.geocoach-loading {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+.geocoach-spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+    margin: 0 auto 10px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

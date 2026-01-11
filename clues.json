@@ -1,0 +1,119 @@
+{
+  "countries": {
+    "IT": {
+      "name": "Italia",
+      "clues": [
+        {
+          "category": "Targhe",
+          "description": "Targhe bianche rettangolari con bande blu su entrambi i lati (EU + Provincia). Targhe posteriori più corte prima del 1999.",
+          "confidence": "HIGH"
+        },
+        {
+          "category": "Bollards",
+          "description": "Bollard bianco con riflettore rosso rettangolare (fronte) e bianco (retro), fascia nera in alto. Talvolta completamente arancioni in zone di montagna.",
+          "confidence": "HIGH"
+        },
+        {
+          "category": "Pali",
+          "description": "Pali in cemento a sezione quadrata o circolare, spesso con piccoli fori. Pali del telefono in legno rari, spesso con cappuccio rosso.",
+          "confidence": "MEDIUM"
+        },
+        {
+          "category": "Segnaletica",
+          "description": "Cartelli di indicazione blu (strade extraurbane), verdi (autostrade), bianchi (urbane). Retro dei cartelli spesso grigio o 'color lamiera'.",
+          "confidence": "MEDIUM"
+        }
+      ]
+    },
+    "FR": {
+      "name": "Francia",
+      "clues": [
+        {
+          "category": "Targhe",
+          "description": "Targhe bianche su entrambi i lati con bande blu (EU + Regione). Vecchie targhe gialle posteriori (pre-2009).",
+          "confidence": "HIGH"
+        },
+        {
+          "category": "Bollards",
+          "description": "Bianchi con fascia rossa riflettente che avvolge il cilindro. Testa spesso rossa.",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    "GB": {
+      "name": "Regno Unito",
+      "clues": [
+        {
+          "category": "Targhe",
+          "description": "Targhe anteriori bianche, posteriori gialle. Guida a sinistra.",
+          "confidence": "HIGH"
+        },
+        {
+          "category": "Strisce",
+          "description": "Linee a zigzag bianche vicino agli attraversamenti pedonali. Doppia linea gialla a bordo strada (divieto di sosta).",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    "DE": {
+      "name": "Germania",
+      "clues": [
+        {
+          "category": "Privacy",
+          "description": "Case spesso sfocate (blur) per privacy.",
+          "confidence": "HIGH"
+        },
+        {
+          "category": "Bollards",
+          "description": "Bianchi con striscia nera diagonale e riflettore rettangolare (bianco/arancione).",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    "NL": {
+      "name": "Paesi Bassi",
+      "clues": [
+        {
+          "category": "Targhe",
+          "description": "Targhe gialle sia anteriori che posteriori con banda blu EU.",
+          "confidence": "HIGH"
+        },
+        {
+          "category": "Infrastrutture",
+          "description": "Piste ciclabili rosse/rosa molto diffuse.",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    "BE": {
+      "name": "Belgio",
+      "clues": [
+        {
+          "category": "Targhe",
+          "description": "Targhe bianche con caratteri rossi (formato vecchio/comune).",
+          "confidence": "HIGH"
+        }
+      ]
+    },
+    "ES": {
+      "name": "Spagna",
+      "clues": [
+        {
+          "category": "Segnaletica",
+          "description": "Retro dei cartelli spesso dipinto di grigio chiaro. Pali dei cartelli spesso bianchi.",
+          "confidence": "MEDIUM"
+        }
+      ]
+    },
+    "PT": {
+      "name": "Portogallo",
+      "clues": [
+        {
+          "category": "Targhe",
+          "description": "Targhe con banda gialla a destra (anno/mese immatricolazione) usate fino al 2020.",
+          "confidence": "HIGH"
+        }
+      ]
+    }
+  }
+}
