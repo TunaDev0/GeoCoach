@@ -1,5 +1,8 @@
 # 🌍 GeoCoach - AI Geography Trainer
 
+![Version](https://img.shields.io/badge/version-2.1-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+
 **GeoCoach** is an educational Chrome Extension designed to help users learn geography and improve their location recognition skills through AI-assisted analysis.
 
 **It acts as a virtual tutor**, analyzing Google Street View™ scenes to explain visual cues (flora, architecture, road markings) that help identify regions.
@@ -21,33 +24,38 @@
 
 - **🤖 AI Analysis**: Uses advanced Vision AI (OpenAI, Anthropic, Gemini) to describe the scene.
 - **🎓 Didactic Reasoning**: Explains *why* a location is likely (e.g., *"The yellow center line and tropical vegetation suggest..."*).
+- **🔄 Auto-Clear**: Automatically clears previous location markers when a new round starts (configurable in Settings).
+- **📍 Ground Truth**: Shows the actual location marker labeled as "Ground Truth" for immediate feedback after you guess.
 - **🙈 Spoiler-Free Learning**: By default, the tool hides specific country names and coordinates, encouraging you to deduce the location yourself based on the clues provided.
 - **🔑 Key Hints**: Highlights educational "meta" clues (e.g., unique utility poles, license plate formats) known to geography enthusiasts.
 - **🗣️ Multi-Language Support**: Learn in your native language (English, Spanish, French, Italian, German, etc.).
 
 ## 🚀 Installation
 
-This extension is provided as open-source software for inspection and local development.
+This extension is distributed as a source package to be installed manually in **Developer Mode**.
 
-1.  **Download** the source code.
-2.  Open Chrome/Edge and go to `chrome://extensions/`.
-3.  Enable **Developer mode**.
-4.  Click **Load unpacked** and select the project folder.
+1.  **Download** the latest source code (ZIP file) from the Releases page and unzip it.
+2.  Open Chrome or Edge and navigate to `chrome://extensions/`.
+3.  Enable **Developer mode** using the toggle switch in the top right corner.
+4.  Click the **Load unpacked** button that appears.
+5.  Select the **unzipped folder** containing the extension files (where `manifest.json` is located).
+6.  The extension should now appear in your list and be ready to use!
 
 ## ⚙️ Configuration
 
 GeoCoach requires you to bring your own API Key. Your key is stored **locally** on your device.
 
-1.  Open the extension Side Panel.
-2.  Go to **Settings**.
-3.  Enter your API Key (e.g., OpenAI, Anthropic, Gemini).
-4.  Select your preferred learning language.
+1.  Open the extension **Side Panel** by clicking the GeoCoach icon in your browser toolbar.
+2.  Click on the **Settings** (gear icon) button.
+3.  **API Key**: Enter your key (e.g., OpenAI, Anthropic, Gemini).
+4.  **Language**: Select your preferred learning language.
+5.  **Auto-Clear**: Enable to automatically remove old pins when a new location is loaded.
 
-## 🔒 Privacy
+## 🔒 Privacy & Security
 
-- **Local Processing**: Your API keys are stored in your browser's local storage (`chrome.storage.local`).
-- **No Data Collection**: This extension does not collect, store, or transmit any personal user data to the developers.
-- **Direct API Calls**: Images are sent directly from your browser to your chosen AI provider (e.g., OpenAI) solely for analysis.
+- **Local Processing**: Your API keys and preferences are stored securely in your browser's local storage (`chrome.storage.local`).
+- **No Tracking**: This extension does not collect, store, or transmit any personal user data, IP addresses, or usage statistics to the developers.
+- **Direct Communication**: Images are sent directly from your browser to your chosen AI provider (e.g., OpenAI) solely for analysis. No middleman servers are used.
 
 ## 📄 License
 
